@@ -7,6 +7,10 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		B4F752C52DD322EB00271DEB /* DBModuleConfig.m in Sources */ = {isa = PBXBuildFile; fileRef = B4F752C12DD322EB00271DEB /* DBModuleConfig.m */; };
+		B4F752C62DD322EB00271DEB /* DBModuleManager.m in Sources */ = {isa = PBXBuildFile; fileRef = B4F752C32DD322EB00271DEB /* DBModuleManager.m */; };
+		B4F752C92DD322FC00271DEB /* DBTestModule.m in Sources */ = {isa = PBXBuildFile; fileRef = B4F752C82DD322FC00271DEB /* DBTestModule.m */; };
+		B4F752CC2DD3282C00271DEB /* TestVC.m in Sources */ = {isa = PBXBuildFile; fileRef = B4F752CB2DD3282C00271DEB /* TestVC.m */; };
 		EC6845372484ED520040BB0D /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = EC6845362484ED520040BB0D /* AppDelegate.m */; };
 		EC68453A2484ED520040BB0D /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = EC6845392484ED520040BB0D /* SceneDelegate.m */; };
 		EC68453D2484ED520040BB0D /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = EC68453C2484ED520040BB0D /* ViewController.m */; };
@@ -16,13 +20,11 @@
 		EC6845482484ED530040BB0D /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = EC6845472484ED530040BB0D /* main.m */; };
 		EC6845522484ED540040BB0D /* DBModuleManageTests.m in Sources */ = {isa = PBXBuildFile; fileRef = EC6845512484ED540040BB0D /* DBModuleManageTests.m */; };
 		EC68455D2484ED540040BB0D /* DBModuleManageUITests.m in Sources */ = {isa = PBXBuildFile; fileRef = EC68455C2484ED540040BB0D /* DBModuleManageUITests.m */; };
-		EC6845732484ED620040BB0D /* DBModuleConfig.m in Sources */ = {isa = PBXBuildFile; fileRef = EC68456B2484ED620040BB0D /* DBModuleConfig.m */; };
 		EC6845742484ED620040BB0D /* DBUIModule.m in Sources */ = {isa = PBXBuildFile; fileRef = EC68456D2484ED620040BB0D /* DBUIModule.m */; };
 		EC684579248601EB0040BB0D /* DBModule.m in Sources */ = {isa = PBXBuildFile; fileRef = EC684578248601EB0040BB0D /* DBModule.m */; };
 		EC68458A24863B410040BB0D /* DBObserver.m in Sources */ = {isa = PBXBuildFile; fileRef = EC68458424863B400040BB0D /* DBObserver.m */; };
 		EC68458B24863B410040BB0D /* MessageBusManager.m in Sources */ = {isa = PBXBuildFile; fileRef = EC68458724863B400040BB0D /* MessageBusManager.m */; };
 		EC68458C24863B410040BB0D /* DBMessage.m in Sources */ = {isa = PBXBuildFile; fileRef = EC68458824863B400040BB0D /* DBMessage.m */; };
-		EC68458F24863B710040BB0D /* DBModuleManage.m in Sources */ = {isa = PBXBuildFile; fileRef = EC68458E24863B710040BB0D /* DBModuleManage.m */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -43,6 +45,14 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		B4F752C02DD322EB00271DEB /* DBModuleConfig.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DBModuleConfig.h; sourceTree = "<group>"; };
+		B4F752C12DD322EB00271DEB /* DBModuleConfig.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = DBModuleConfig.m; sourceTree = "<group>"; };
+		B4F752C22DD322EB00271DEB /* DBModuleManager.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DBModuleManager.h; sourceTree = "<group>"; };
+		B4F752C32DD322EB00271DEB /* DBModuleManager.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = DBModuleManager.m; sourceTree = "<group>"; };
+		B4F752C72DD322FC00271DEB /* DBTestModule.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = DBTestModule.h; sourceTree = "<group>"; };
+		B4F752C82DD322FC00271DEB /* DBTestModule.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = DBTestModule.m; sourceTree = "<group>"; };
+		B4F752CA2DD3282C00271DEB /* TestVC.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TestVC.h; sourceTree = "<group>"; };
+		B4F752CB2DD3282C00271DEB /* TestVC.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TestVC.m; sourceTree = "<group>"; };
 		EC6845322484ED520040BB0D /* DBModuleManage.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DBModuleManage.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		EC6845352484ED520040BB0D /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
 		EC6845362484ED520040BB0D /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
@@ -61,10 +71,8 @@
 		EC6845582484ED540040BB0D /* DBModuleManageUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DBModuleManageUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		EC68455C2484ED540040BB0D /* DBModuleManageUITests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = DBModuleManageUITests.m; sourceTree = "<group>"; };
 		EC68455E2484ED540040BB0D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		EC68456B2484ED620040BB0D /* DBModuleConfig.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DBModuleConfig.m; sourceTree = "<group>"; };
 		EC68456D2484ED620040BB0D /* DBUIModule.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DBUIModule.m; sourceTree = "<group>"; };
 		EC68456E2484ED620040BB0D /* DBUIModule.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DBUIModule.h; sourceTree = "<group>"; };
-		EC6845702484ED620040BB0D /* DBModuleConfig.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DBModuleConfig.h; sourceTree = "<group>"; };
 		EC684577248601EB0040BB0D /* DBModule.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = DBModule.h; path = DBModuleManage/DBModule.h; sourceTree = SOURCE_ROOT; };
 		EC684578248601EB0040BB0D /* DBModule.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = DBModule.m; path = DBModuleManage/DBModule.m; sourceTree = SOURCE_ROOT; };
 		EC68458424863B400040BB0D /* DBObserver.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DBObserver.m; sourceTree = "<group>"; };
@@ -73,8 +81,6 @@
 		EC68458724863B400040BB0D /* MessageBusManager.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MessageBusManager.m; sourceTree = "<group>"; };
 		EC68458824863B400040BB0D /* DBMessage.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DBMessage.m; sourceTree = "<group>"; };
 		EC68458924863B400040BB0D /* DBObserver.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DBObserver.h; sourceTree = "<group>"; };
-		EC68458D24863B710040BB0D /* DBModuleManage.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DBModuleManage.h; sourceTree = "<group>"; };
-		EC68458E24863B710040BB0D /* DBModuleManage.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DBModuleManage.m; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -102,6 +108,17 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		B4F752C42DD322EB00271DEB /* ModuleManager */ = {
+			isa = PBXGroup;
+			children = (
+				B4F752C02DD322EB00271DEB /* DBModuleConfig.h */,
+				B4F752C12DD322EB00271DEB /* DBModuleConfig.m */,
+				B4F752C22DD322EB00271DEB /* DBModuleManager.h */,
+				B4F752C32DD322EB00271DEB /* DBModuleManager.m */,
+			);
+			path = ModuleManager;
+			sourceTree = "<group>";
+		};
 		EC6845292484ED520040BB0D = {
 			isa = PBXGroup;
 			children = (
@@ -131,10 +148,8 @@
 				EC6845392484ED520040BB0D /* SceneDelegate.m */,
 				EC68453B2484ED520040BB0D /* ViewController.h */,
 				EC68453C2484ED520040BB0D /* ViewController.m */,
-				EC6845702484ED620040BB0D /* DBModuleConfig.h */,
-				EC68456B2484ED620040BB0D /* DBModuleConfig.m */,
-				EC68458D24863B710040BB0D /* DBModuleManage.h */,
-				EC68458E24863B710040BB0D /* DBModuleManage.m */,
+				B4F752CA2DD3282C00271DEB /* TestVC.h */,
+				B4F752CB2DD3282C00271DEB /* TestVC.m */,
 				EC68457A248636E30040BB0D /* MessageBus */,
 				EC68456C2484ED620040BB0D /* Module */,
 				EC68453E2484ED520040BB0D /* Main.storyboard */,
@@ -167,6 +182,9 @@
 		EC68456C2484ED620040BB0D /* Module */ = {
 			isa = PBXGroup;
 			children = (
+				B4F752C72DD322FC00271DEB /* DBTestModule.h */,
+				B4F752C82DD322FC00271DEB /* DBTestModule.m */,
+				B4F752C42DD322EB00271DEB /* ModuleManager */,
 				EC684577248601EB0040BB0D /* DBModule.h */,
 				EC684578248601EB0040BB0D /* DBModule.m */,
 				EC68456E2484ED620040BB0D /* DBUIModule.h */,
@@ -319,16 +337,18 @@
 			buildActionMask = 2147483647;
 			files = (
 				EC68458C24863B410040BB0D /* DBMessage.m in Sources */,
+				B4F752C92DD322FC00271DEB /* DBTestModule.m in Sources */,
 				EC68458B24863B410040BB0D /* MessageBusManager.m in Sources */,
 				EC684579248601EB0040BB0D /* DBModule.m in Sources */,
 				EC68453D2484ED520040BB0D /* ViewController.m in Sources */,
 				EC6845742484ED620040BB0D /* DBUIModule.m in Sources */,
 				EC6845372484ED520040BB0D /* AppDelegate.m in Sources */,
+				B4F752C52DD322EB00271DEB /* DBModuleConfig.m in Sources */,
+				B4F752C62DD322EB00271DEB /* DBModuleManager.m in Sources */,
 				EC6845482484ED530040BB0D /* main.m in Sources */,
 				EC68453A2484ED520040BB0D /* SceneDelegate.m in Sources */,
-				EC68458F24863B710040BB0D /* DBModuleManage.m in Sources */,
 				EC68458A24863B410040BB0D /* DBObserver.m in Sources */,
-				EC6845732484ED620040BB0D /* DBModuleConfig.m in Sources */,
+				B4F752CC2DD3282C00271DEB /* TestVC.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

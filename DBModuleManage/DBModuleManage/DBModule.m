@@ -8,13 +8,22 @@
 
 #import "DBModule.h"
 
-@implementation DBModule
-- (void)run{
-    
-}
-- (void)onDestroy{
-}
-- (void)onReceiveMessage:(DBMessage *)message{
+@interface DBModule ()
+@property (nonatomic, copy, readwrite, nullable) NSString *identifier;
+@end
 
+@implementation DBModule
+
+- (void)run {
 }
+
+- (void)environmentDidLoad {
+}
+
+- (void)onDestroy {
+}
+
+- (void)onReceiveMessage:(DBMessage *)message {
+}
+
 @end

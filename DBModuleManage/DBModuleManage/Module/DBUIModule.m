@@ -7,6 +7,11 @@
 //
 
 #import "DBUIModule.h"
+#import <UIKit/UIKit.h>
+
+@interface DBUIModule ()
+@property (nonatomic, weak) UIButton *button;
+@end
 
 @implementation DBUIModule
 - (void)run{
@@ -15,6 +20,7 @@
     btn.backgroundColor = [UIColor redColor];
     [btn addTarget:self action:@selector(btnClick) forControlEvents:UIControlEventTouchUpInside];
     [self.moduleManage.viewController.view addSubview:btn];
+    self.button = btn;
 
     NSLog(@"run  DBUIModule");
 }
@@ -26,6 +32,7 @@
 
 }
 - (void)onDestroy{
+    [self.button removeFromSuperview];
     NSLog(@"onDestroy  DBUIModule");
 }
 

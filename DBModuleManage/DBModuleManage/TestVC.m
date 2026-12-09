@@ -9,65 +9,54 @@
 #import "TestVC.h"
 #import "DBModuleManager.h"
 #import "DBUIModule.h"
+#import "DBTestModule.h"
 #import "MessageBusManager.h"
 @interface TestVC ()
 @property (nonatomic, strong) DBModuleManager *moduleManage;
-@property (nonatomic, strong) MessageBusManager *messageBusManager;
-
 @end
 
 @implementation TestVC
-- (instancetype)init
-{
-    self = [super init];
-    if (self) {
-            self.moduleManage = [[DBModuleManager alloc] init];
-           
-           self.messageBusManager = [[MessageBusManager alloc] init];
-           
-        
-    }
-    return self;
-}
+
 - (void)viewDidLoad {
     [super viewDidLoad];
+    NSLog(@"%@,,,super:%@",self,[super class]);
     self.view.backgroundColor = [UIColor blackColor];
-
-    
-    
-    {
-        DBModuleConfig *config = [[DBModuleConfig alloc] init];
-        config.className =@"DBUIModule";
-        config.idenfiter = @"DBModuleUI";
-        config.priority = DBModulePriorityNormal;
-        config.messages = @[];
-        [self.moduleManage registerModule:config];
-    }
-    
-    {
-        DBModuleConfig *config = [[DBModuleConfig alloc] init];
-        config.className =@"DBTestModule";
-        config.idenfiter = @"DBModuleTest";
-        config.priority = DBModulePriorityWhenUse;
-        config.messages = @[@"hhh"];
-        [self.moduleManage registerModule:config];
-    }
-    
-    
-    
-    
-    
-    
+    self.moduleManage = [[DBModuleManager alloc] initWithSceneIdentifier:@"demo" context:nil];
     self.moduleManage.viewController = self;
-    self.moduleManage.messageBusManager = self.messageBusManager;
-    self.messageBusManager.moduleManager = self.moduleManage;
-    [self.moduleManage installModule];
-    // Do any additional setup after loading the view.
 }
-- (void)viewWillDisappear:(BOOL)animated{
-    [super viewWillDisappear:animated];
+
+- (void)viewWillAppear:(BOOL)animated {
+    [super viewWillAppear:animated];
+
+    // 页面每次进入时重新注册。上一次退出时已清空模块和配置。
+    DBModuleConfig *uiConfig = [[DBModuleConfig alloc] init];
+    uiConfig.moduleClass = DBUIModule.class;
+    uiConfig.identifier = @"DBModuleUI";
+    uiConfig.priority = DBModulePriorityNormal;
+    [self.moduleManage registerModule:uiConfig];
+
+    // 测试模块等待按钮发出的必需消息，收到后才创建。
+    DBModuleConfig *testConfig = [[DBModuleConfig alloc] init];
+    testConfig.moduleClass = DBTestModule.class;
+    testConfig.identifier = @"DBModuleTest";
+    testConfig.priority = DBModulePriorityWhenUse;
+    testConfig.messages = @[@"hhh"];
+    [self.moduleManage registerModule:testConfig];
+
+    [self.moduleManage installModule];
+}
+
+- (void)viewDidAppear:(BOOL)animated {
+    [super viewDidAppear:animated];
+    // 页面显示后通知模块，依赖宿主视图的初始化可在此时执行。
+    [self.moduleManage notifyEnvironmentReady];
+}
+
+- (void)viewDidDisappear:(BOOL)animated {
+    [super viewDidDisappear:animated];
     [self.moduleManage uninstallModule];
 }
+
 /*
 #pragma mark - Navigation
 
